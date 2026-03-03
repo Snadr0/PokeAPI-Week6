@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<title>Pokemon Team Builder</title>
+		<link rel="stylesheet" href="6_css1.css">
+	</head>
+	
+	<body>
+
+		<br>
+		<label for="pokemonInput">Name or ID</label>
+		<input type="text" id="input">
+    	<button id="searchBtn" onclick="pokemon()">Find</button><br>
+		<br>
+
+    	<img id="img" src="missingNo.png" alt="Pokemon Image"><br>
+
+		<audio id="pokemonCry" controls></audio><br>
+		<br>
+
+		<div id="moves">
+    		<select id="move1"></select>
+    		<select id="move2"></select>
+    		<select id="move3"></select>
+    		<select id="move4"></select>
+		</div>
+		<br>
+
+    	<button id="addButton" onclick="newPokemonTeam()">Add to Team</button>
+
+		<div id="team"></div>
+
+		<script src="js.js"></script>
+
+	</body>
+</html>
